@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/valueSet/1.0.0/schema.json",
+  "name": "PROD",
+  "variableOverrides": [
+    {
+      "name": "WORKSPACE_ID",
+      "value": "ea195022-97ef-434b-ab47-14bb255aa7d0"
+    },
+    {
+      "name": "SILVER_LH_DATAGOVERNANCE_ID",
+      "value": "bc08fcca-d850-4094-87c5-26becf044b72"
+    },
+    {
+      "name": "ENV_NAME",
+      "value": "PROD"
+    }
+  ]
+}
