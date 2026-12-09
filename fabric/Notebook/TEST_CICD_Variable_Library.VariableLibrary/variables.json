@@ -1,0 +1,23 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/variables/1.0.0/schema.json",
+  "variables": [
+    {
+      "name": "ENV_NAME",
+      "note": "",
+      "type": "String",
+      "value": "DEV"
+    },
+    {
+      "name": "WORKSPACE_ID",
+      "note": "",
+      "type": "String",
+      "value": "0541636a-e0e1-4ebb-968c-bfd0455d44a3"
+    },
+    {
+      "name": "SILVER_LH_DATAGOVERNANCE_ID",
+      "note": "",
+      "type": "String",
+      "value": "ff394eb3-7440-4a9a-ac84-6f5fb0a3b309"
+    }
+  ]
+}
