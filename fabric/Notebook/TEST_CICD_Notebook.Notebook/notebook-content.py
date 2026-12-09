@@ -119,5 +119,16 @@ print("Folder test dihapus:", test_path)
 # META   "language_group": "synapse_pyspark"
 # META }
 
+# CELL ********************
+
+print("versi 2 - skenario alur normal")
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
+
 # MARKDOWN ********************
 
