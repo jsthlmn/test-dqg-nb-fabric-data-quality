@@ -130,16 +130,5 @@ print("versi 2 - skenario alur normal")
 # META   "language_group": "synapse_pyspark"
 # META }
 
-# CELL ********************
-
-print("versi 3 - skenario tiga akun - 2026-12-10")
-
-# METADATA ********************
-
-# META {
-# META   "language": "python",
-# META   "language_group": "synapse_pyspark"
-# META }
-
 # MARKDOWN ********************
 
