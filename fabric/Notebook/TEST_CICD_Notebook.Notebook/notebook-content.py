@@ -132,7 +132,7 @@ print("versi 2 - skenario alur normal")
 
 # CELL ********************
 
-print("versi 3 - skenario tiga akun")
+print("versi 3 - skenario tiga akun - 2026-12-10")
 
 # METADATA ********************
 
